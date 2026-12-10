@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "t7us-sectools"
+version = "2.0.0"
+description = "32 practical security command-line tools (EN/AR docs): secrets, code, network, crypto, forensics"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Thamer (t7us)" }]
+keywords = ["security", "cybersecurity", "scanner", "cli", "secrets", "devsecops", "pentest", "forensics", "arabic"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/t7us/sec-toolkit"
+
+[project.optional-dependencies]
+crypto = ["cryptography>=3.4"]
+
+[project.scripts]
+sectools = "sectools.cli:main"
+secretscan = "sectools.cli:secretscan"
+codescan = "sectools.cli:codescan"
+depscan = "sectools.cli:depscan"
+dockerscan = "sectools.cli:dockerscan"
+envcheck = "sectools.cli:envcheck"
+portscan = "sectools.cli:portscan"
+sslcheck = "sectools.cli:sslcheck"
+headercheck = "sectools.cli:headercheck"
+cookiecheck = "sectools.cli:cookiecheck"
+corscheck = "sectools.cli:corscheck"
+dnscheck = "sectools.cli:dnscheck"
+portwatch = "sectools.cli:portwatch"
+subnetcalc = "sectools.cli:subnetcalc"
+passtool = "sectools.cli:passtool"
+pwncheck = "sectools.cli:pwncheck"
+totp = "sectools.cli:totp"
+filecrypt = "sectools.cli:filecrypt"
+hashtool = "sectools.cli:hashtool"
+hashid = "sectools.cli:hashid"
+jwttool = "sectools.cli:jwttool"
+sshkeycheck = "sectools.cli:sshkeycheck"
+sshlog = "sectools.cli:sshlog"
+weblog = "sectools.cli:weblog"
+emailheaders = "sectools.cli:emailheaders"
+urlcheck = "sectools.cli:urlcheck"
+iocextract = "sectools.cli:iocextract"
+exifscan = "sectools.cli:exifscan"
+permcheck = "sectools.cli:permcheck"
+codec = "sectools.cli:codec"
+cipher = "sectools.cli:cipher"
+cvss = "sectools.cli:cvss"
+vulnreport = "sectools.cli:vulnreport"
+
+[tool.setuptools.packages.find]
+where = ["src"]
